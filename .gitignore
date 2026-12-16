@@ -1,0 +1,16 @@
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+google-service-account.json
+*.pem
+
+# Dependencies and OS noise
+node_modules/
+.DS_Store
+npm-debug.log*
+
+# Local tooling
+.railway/
+.vscode/
+.idea/

@@ -1,0 +1,17 @@
+{
+  "voice_id": "retell-Marissa",
+  "agents": {
+    "tell-1": {
+      "agent_id": "agent_2f65960aa434feb292fcb2521b",
+      "llm_id": "llm_28c419e832f24f4a22fb775fb1e7"
+    },
+    "claude-5.5-sonnet": {
+      "agent_id": "agent_d03260f81b7c2ef713ff5cfde3",
+      "llm_id": "llm_c8ea7af4fdf97ffe265ced02029c"
+    },
+    "gpt-5.5": {
+      "agent_id": "agent_c690f903db5725d8385fced3b8",
+      "llm_id": "llm_a8c25fcf00dac92edbb330480053"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "agents": {
+    "OUTBOUND_RESUBMIT": {
+      "agent_id": "agent_cc9588f37a182afd7f6a605a63",
+      "llm_id": "llm_f1e632db00313996c148a14eac1c",
+      "name": "Simple Sell - Outbound new lead (Alex)"
+    },
+    "FORM_SUBMITTED": {
+      "agent_id": "agent_46c941e42c7492ea8d76e51268",
+      "llm_id": "llm_52f1c6bbcd37377cb92a2491cccc",
+      "name": "Simple Sell - Form follow-up / reactivation (Alex)"
+    },
+    "INBOUND": {
+      "agent_id": "agent_95fc716e59ff4382c08b399e10",
+      "llm_id": "llm_b4185d7ae249d901efd9357063e4",
+      "name": "Simple Sell - Inbound (Alex) - NOT attached to a number"
+    }
+  },
+  "voice_id": "retell-Marissa",
+  "model": "tell-1",
+  "from_number": "+19714588656"
+}

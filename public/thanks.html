@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Thank You | Simple Sell Home Offers</title>
+<meta name="robots" content="noindex">
+<!--TRACKING-->
+<meta name="theme-color" content="#0f2b4c">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500&display=swap" rel="stylesheet">
+<style>
+  :root { --navy:#0f2b4c; --blue:#1478e0; --blue-dark:#0f5fb8; --gray:#efefef; --ink:#161616; --line:#cfd8e3; --good:#17703f; --bad:#b3261e;
+    --font:"Montserrat","Segoe UI",system-ui,-apple-system,Arial,sans-serif; --font-logo:"Source Serif 4",Georgia,serif; }
+  *,*::before,*::after { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; font: 400 18px/1.5 var(--font); color: var(--ink); background: var(--gray); }
+  header { background: #fff; border-bottom: 1px solid #dfe6ee; display: flex; justify-content: center; padding: 8px 16px; }
+  .brand { display: inline-grid; justify-items: center; gap: 2px; text-decoration: none; color: var(--navy); }
+  .brand__roof { width: 44px; height: auto; display: block; }
+  .brand__words { display: grid; justify-items: center; line-height: 1; }
+  .brand__words b { font: 500 26px/1 var(--font-logo); letter-spacing: -0.015em; }
+  .brand__words span { display: block; margin-top: 4px; padding-top: 4px; border-top: 1px solid #9aa9bf; width: 100%; text-align: center; font: 400 7px/1 var(--font-logo); letter-spacing: 0.42em; padding-left: 0.42em; color: #5f7088; }
+  @media (max-width: 560px) { header { display: none; } }
+  main { flex: 1; width: 100%; max-width: 640px; margin: 0 auto; padding: 48px 20px; text-align: center; }
+  svg.ok { width: 84px; height: 84px; color: var(--good); }
+  h1 { margin: 12px 0 10px; font: 500 clamp(28px, 7.5vw, 38px)/1.25 var(--font); color: var(--ink); text-wrap: balance; }
+  p { margin: 0 0 14px; font-size: 17px; }
+  a.tel { display: inline-block; padding: 10px 6px; font: 700 34px/1.1 var(--font); color: var(--blue-dark); text-decoration: none; }
+</style>
+</head>
+<body>
+<header><a class="brand" href="index.html" aria-label="Simple Sell Home Offers, home"><svg class="brand__roof" viewBox="0 0 680 270" aria-hidden="true"><path d="M25 212 L213 26" stroke="currentColor" stroke-width="44" stroke-linecap="round" fill="none"/><path fill="currentColor" d="M213 24 L282 56 L526 56 Q548 56 562 72 L664 192 Q680 212 654 234 L384 234 Q372 234 364 225 L213 70 Z"/><rect x="400" y="8" width="64" height="52" fill="currentColor"/><g fill="currentColor"><rect x="153" y="150" width="54" height="54"/><rect x="215" y="150" width="58" height="54"/><rect x="153" y="212" width="54" height="56"/><rect x="215" y="212" width="58" height="56"/></g></svg><span class="brand__words"><b>simple sell</b><span>HOME OFFERS</span></span></a></header>
+<main>
+  <svg class="ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>
+  <h1>Thank you!</h1>
+  <p>Please keep your phone nearby. Our assistant will call you in a few minutes to go over your offer.</p>
+  <p>Want to talk right now?</p>
+  <a class="tel" href="tel:+15034448706">(503) 444-8706</a>
+</main>
+<script>
+  try {
+    (window.dataLayer = window.dataLayer || []).push({ event: 'thank_you_view' });
+    if (window.gtag) window.gtag('event', 'thank_you_view');
+    if (window.fbq) window.fbq('trackCustom', 'QuizComplete');
+  } catch (e) {}
+</script>
+</body>
+</html>

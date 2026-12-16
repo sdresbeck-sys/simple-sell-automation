@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A Few Quick Questions | Simple Sell Home Offers</title>
+<meta name="robots" content="noindex">
+<!--TRACKING-->
+<meta name="theme-color" content="#0f2b4c">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500&display=swap" rel="stylesheet">
+<style>
+  :root { --navy:#0f2b4c; --blue:#1478e0; --blue-dark:#0f5fb8; --gray:#efefef; --ink:#161616; --line:#cfd8e3; --good:#17703f; --bad:#b3261e;
+    --font:"Montserrat","Segoe UI",system-ui,-apple-system,Arial,sans-serif; --font-logo:"Source Serif 4",Georgia,serif; }
+  *,*::before,*::after { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; font: 400 18px/1.5 var(--font); color: var(--ink); background: var(--gray); }
+  header { background: #fff; border-bottom: 1px solid #dfe6ee; display: flex; justify-content: center; padding: 8px 16px; }
+  .brand { display: inline-grid; justify-items: center; gap: 2px; text-decoration: none; color: var(--navy); }
+  .brand__roof { width: 44px; height: auto; display: block; }
+  .brand__words { display: grid; justify-items: center; line-height: 1; }
+  .brand__words b { font: 500 26px/1 var(--font-logo); letter-spacing: -0.015em; }
+  .brand__words span { display: block; margin-top: 4px; padding-top: 4px; border-top: 1px solid #9aa9bf; width: 100%; text-align: center; font: 400 7px/1 var(--font-logo); letter-spacing: 0.42em; padding-left: 0.42em; color: #5f7088; }
+  @media (max-width: 560px) { header { display: none; } }
+  .progress { height: 8px; background: #dfe6ee; }
+  .progress i { display: block; height: 100%; width: 0; background: var(--blue); border-radius: 0 4px 4px 0; transition: width .3s ease; }
+  main#quiz { display: flex; flex-direction: column; }
+  #step { flex: 1; display: flex; flex-direction: column; }
+  .help { margin-top: auto !important; margin-bottom: 0; }
+  .opts--few .opt span { min-height: 84px; font-size: 22px; }
+  .opts--few { gap: 14px; }
+  .opts--few + .hint { margin-top: 18px; }
+  main { flex: 1; width: 100%; max-width: 640px; margin: 0 auto; padding: 18px 20px 40px; }
+  .top { display: flex; align-items: center; justify-content: space-between; min-height: 52px; }
+  .back { display: inline-flex; align-items: center; gap: 8px; min-height: 52px; padding: 0 14px 0 6px; background: none; border: 0; font: 600 17px/1 var(--font); color: var(--blue-dark); cursor: pointer; }
+  .back svg { width: 24px; height: 24px; }
+  .count { font: 600 16px/1 var(--font); color: #555; }
+  h1 { margin: 12px 0 10px; font: 500 clamp(26px, 7.2vw, 36px)/1.25 var(--font); color: var(--ink); text-align: center; text-wrap: balance; }
+  h1:focus { outline: none; }
+  .sub { margin: 0 0 24px; text-align: center; font-size: 17px; color: #444; }
+  .opts { display: grid; gap: 12px; }
+  .opt { display: block; width: 100%; margin: 0; padding: 0; background: none; border: 0; text-align: left; font: inherit; color: inherit; cursor: pointer; -webkit-appearance: none; appearance: none; }
+  .opt span { display: flex; align-items: center; gap: 14px; min-height: 68px; padding: 12px 18px; background: #fff; border: 2px solid var(--line); border-radius: 8px; font: 600 20px/1.25 var(--font); color: var(--ink); transition: border-color .15s, background .15s; }
+  .opt span::before { content: ""; flex: none; width: 24px; height: 24px; border-radius: 50%; border: 2px solid #9fb0c4; background: #fff; }
+  .opt:hover span { border-color: var(--blue); }
+  .opt.is-on span { background: var(--blue); border-color: var(--blue); color: #fff; }
+  .opt.is-on span::before { border-color: #fff; background: radial-gradient(#fff 0 40%, transparent 45%); }
+  .opt:focus-visible span { outline: 4px solid var(--blue); outline-offset: 3px; }
+  .field { display: grid; gap: 8px; margin-top: 18px; }
+  .field label { font: 600 17px/1.2 var(--font); color: var(--ink); }
+  .field label small { font: 400 15px/1 var(--font); color: #555; }
+  .field input { width: 100%; min-height: 58px; padding: 0 16px; font: 400 18px/1 var(--font); color: var(--ink); background: #fff; border: 2px solid #b8c4d2; border-radius: 4px; }
+  .field input:focus { outline: none; border-color: var(--blue); box-shadow: 0 0 0 3px rgba(20,120,224,.35); }
+  .btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 58px; margin-top: 22px; border: 0; border-radius: 4px; background: var(--blue); color: #fff; font: 700 18px/1 var(--font); cursor: pointer; }
+  .btn:hover { background: var(--blue-dark); }
+  .btn--ghost { background: #fff; color: var(--blue-dark); border: 2px solid var(--blue); margin-top: 12px; }
+  .btn--ghost:hover { background: #e8f0fb; }
+  .btn:disabled { opacity: .45; cursor: not-allowed; }
+  .hint { margin: 12px 0 0; text-align: center; font-size: 15px; color: #555; }
+  .help { margin: 26px 0 0; min-height: 0; padding-top: 18px; border-top: 1px solid #d3dbe5; text-align: center; font-size: 16px; }
+  .help a { color: var(--blue-dark); font-weight: 700; white-space: nowrap; display: inline-block; padding: 8px 4px; }
+  .err { margin: 14px 0 0; text-align: center; font-weight: 700; color: var(--bad); }
+  .safe { margin: 18px 0 0; text-align: center; font-size: 15px; color: #555; }
+  .done { text-align: center; padding-top: 20px; }
+  .done svg { width: 84px; height: 84px; color: var(--good); }
+  .done h1 { margin-top: 12px; }
+  @media (prefers-reduced-motion: reduce) { .progress i, .opt span { transition: none; } }
+</style>
+</head>
+<body>
+<header><a class="brand" href="index.html" aria-label="Simple Sell Home Offers, home"><svg class="brand__roof" viewBox="0 0 680 270" aria-hidden="true"><path d="M25 212 L213 26" stroke="currentColor" stroke-width="44" stroke-linecap="round" fill="none"/><path fill="currentColor" d="M213 24 L282 56 L526 56 Q548 56 562 72 L664 192 Q680 212 654 234 L384 234 Q372 234 364 225 L213 70 Z"/><rect x="400" y="8" width="64" height="52" fill="currentColor"/><g fill="currentColor"><rect x="153" y="150" width="54" height="54"/><rect x="215" y="150" width="58" height="54"/><rect x="153" y="212" width="54" height="56"/><rect x="215" y="212" width="58" height="56"/></g></svg><span class="brand__words"><b>simple sell</b><span>HOME OFFERS</span></span></a></header>
+<div class="progress" role="progressbar" aria-label="Progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="bar"></i></div>
+<main id="quiz" aria-live="polite">
+  <div class="top"><button class="back" id="back" type="button" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Back</button><span class="count" id="count"></span></div>
+  <div id="step"></div>
+</main>
+<script>
+(function () {
+  var ENDPOINT = '/webhook/lead-intake/step1';
+  var STEP2 = ENDPOINT.replace('/step1', '/step2');
+  function store(k) { try { return JSON.parse(sessionStorage.getItem(k)); } catch (e) { return null; } }
+  function save(k, v) { try { sessionStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function drop(k) { try { sessionStorage.removeItem(k); } catch (e) {} }
+  function track(name, meta, fb) {
+    try {
+      (window.dataLayer = window.dataLayer || []).push({ event: name });
+      if (window.gtag) window.gtag('event', name, meta || {});
+      if (window.fbq && fb) window.fbq('trackCustom', fb);
+    } catch (e) {}
+  }
+  // The lead conversion: fired once per lead, on the page after the form, so
+  // the ad tags are loaded and the page stays open while the event is sent.
+  function fireLeadOnce() {
+    try { if (sessionStorage.getItem('sshoLeadTracked') === '1') return; sessionStorage.setItem('sshoLeadTracked', '1'); } catch (e) {}
+    try {
+      track('generate_lead', { value: 1 });
+      var t = window.SSHO_TRACK || {};
+      if (window.gtag && t.adsLead) window.gtag('event', 'conversion', { send_to: t.adsLead });
+      if (window.fbq) window.fbq('track', 'Lead');
+    } catch (e) {}
+  }
+
+  var lead = store('sshoLead');
+  var urlId = new URLSearchParams(location.search).get('l');
+  if (!lead && urlId) lead = { lead_id: urlId };
+  if (!lead) {
+    if (ENDPOINT) { location.replace('index.html'); return; }
+    lead = { lead_id: 'preview', phone: '5035550100', property_address: 'Preview address' };
+  }
+  var needPhone = !lead.phone;
+  fireLeadOnce();
+
+  var STEPS = [
+    { key: 'timeline', title: 'When do you want to sell?', sub: 'We can close fast or wait. Whatever works for you.', opts: ['As soon as possible', 'In 1 to 2 months', 'In 3 to 6 months', 'Just curious'] },
+    { key: 'selling_reason', title: 'Why are you thinking of selling?', sub: 'Pick the one that fits best.', opts: ['I inherited the home', 'I am behind on payments', 'I am moving', 'Divorce or life change', 'Repairs cost too much', 'Something else'] },
+    { key: 'property_condition', title: 'What shape is the house in?', sub: 'No need to fix anything. We buy as-is.', opts: ['Move-in ready', 'Needs some work', 'Needs a lot of work'] },
+    { key: 'is_your_property_already_listed', title: 'Is the house listed with an agent?', sub: 'Either answer is fine.', opts: ['No', 'Yes'] },
+    { key: 'fair_price', title: 'What price would you be happy with?', sub: 'A rough number is fine. You can also skip this.', price: true },
+    { key: 'contact', title: 'Last step. What should we call you?', sub: needPhone ? 'Just your first name and phone number.' : 'Just your first name. Email is optional.' }
+  ];
+
+  var saved = store('sshoQuiz');
+  var resume = saved && saved.lead_id === lead.lead_id ? saved : {};
+  var answers = resume.answers || {};
+  var i = Math.min(resume.i || 0, STEPS.length - 1);
+  var timer, finished = false, partialSent = false;
+  var stepEl = document.getElementById('step'), bar = document.getElementById('bar'), count = document.getElementById('count'), back = document.getElementById('back');
+  var prog = document.querySelector('.progress');
+
+  function esc(t) { return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'); }
+  function persist() { save('sshoQuiz', { lead_id: lead.lead_id, answers: answers, i: i }); }
+  function go(n) { clearTimeout(timer); i = n; try { history.pushState({ i: i }, ''); } catch (e) {} persist(); render(); }
+
+  function render() {
+    var s = STEPS[i];
+    var pct = Math.round((i / STEPS.length) * 100);
+    bar.style.width = (pct || 6) + '%'; prog.setAttribute('aria-valuenow', pct);
+    count.textContent = 'Step ' + (i + 1) + ' of ' + STEPS.length;
+    back.hidden = i === 0;
+    track('quiz_step_' + (i + 1));
+    var h = '<h1 tabindex="-1">' + s.title + '</h1><p class="sub">' + s.sub + '</p>';
+    if (s.opts) {
+      h += '<div class="opts' + (s.opts.length <= 3 ? ' opts--few' : '') + '" role="group" aria-label="' + esc(s.title) + '">';
+      s.opts.forEach(function (o) {
+        var on = answers[s.key] === o;
+        h += '<button type="button" class="opt' + (on ? ' is-on' : '') + '" aria-pressed="' + on + '" data-v="' + esc(o) + '"><span>' + o + '</span></button>';
+      });
+      h += '</div><p class="hint">Tap your answer. You can go back any time.</p>';
+    } else if (s.price) {
+      h += '<div class="field"><label for="fair_price">Price in dollars</label><input id="fair_price" type="text" inputmode="numeric" placeholder="$" value="' + esc(answers.fair_price || '') + '"></div>' +
+        '<button class="btn" id="go" type="button">Continue</button><button class="btn btn--ghost" id="skip" type="button">I am not sure yet</button>';
+    } else {
+      h += '<form id="contact" novalidate>' +
+        '<div class="field"><label for="first_name">Your first name</label><input id="first_name" name="first_name" type="text" autocomplete="given-name" value="' + esc(answers.first_name || '') + '"></div>' +
+        (needPhone ? '<div class="field"><label for="phone">Your phone number</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" value="' + esc(answers.phone || '') + '"></div>' : '') +
+        '<div class="field"><label for="email">Email <small>(optional)</small></label><input id="email" name="email" type="email" inputmode="email" autocomplete="email" value="' + esc(answers.email || '') + '"></div>' +
+        '<button class="btn" type="submit">Get My Cash Offer</button><p class="err" id="err" role="alert" hidden></p>' +
+        '<button class="btn btn--ghost" id="finish" type="button" hidden>Skip this and finish</button>' +
+        '<p class="safe">Free. No obligation. We will never sell your information.</p></form>';
+    }
+    h += '<p class="help">Prefer to answer by phone? Call <a href="tel:+15034448706">(503) 444-8706</a></p>';
+    stepEl.innerHTML = h;
+    var h1 = stepEl.querySelector('h1'); if (h1 && i > 0) { try { h1.focus({ preventScroll: true }); } catch (e) {} }
+    window.scrollTo(0, 0);
+    Array.prototype.forEach.call(stepEl.querySelectorAll('.opt'), function (b) {
+      b.addEventListener('click', function () {
+        answers[s.key] = b.getAttribute('data-v'); persist();
+        Array.prototype.forEach.call(stepEl.querySelectorAll('.opt'), function (x) {
+          var on = x === b; x.classList.toggle('is-on', on); x.setAttribute('aria-pressed', on);
+        });
+        clearTimeout(timer); timer = setTimeout(function () { go(i + 1); }, 450);
+      });
+    });
+    if (s.price) {
+      var pi = document.getElementById('fair_price');
+      document.getElementById('go').addEventListener('click', function () { var v = pi.value.trim(); if (v) answers.fair_price = v; else delete answers.fair_price; go(i + 1); });
+      document.getElementById('skip').addEventListener('click', function () { delete answers.fair_price; go(i + 1); });
+    }
+    var f = document.getElementById('contact');
+    if (f) {
+      ['first_name', 'phone', 'email'].forEach(function (n) {
+        var el = f.elements[n]; if (el) el.addEventListener('input', function () { answers[n] = el.value.trim(); persist(); });
+      });
+      document.getElementById('finish').addEventListener('click', function () { finish(); });
+      f.addEventListener('submit', submit);
+    }
+  }
+
+  back.addEventListener('click', function () { clearTimeout(timer); if (i > 0) history.back(); });
+  window.addEventListener('popstate', function (e) {
+    clearTimeout(timer);
+    var n = e.state && typeof e.state.i === 'number' ? e.state.i : 0;
+    i = Math.min(n, STEPS.length - 1); persist(); render();
+  });
+
+  function payload() {
+    var d = { lead_id: lead.lead_id, phone: lead.phone || '', property_address: lead.property_address || '' };
+    ['timeline', 'selling_reason', 'property_condition', 'is_your_property_already_listed', 'fair_price', 'first_name', 'email'].forEach(function (k) { if (answers[k]) d[k] = answers[k]; });
+    if (needPhone && answers.phone) d.phone = answers.phone;
+    d.Property_condition = d.property_condition; d.sellingtimeline = d.timeline;
+    return d;
+  }
+  // If someone leaves partway, send what they already answered (once).
+  window.addEventListener('pagehide', function () {
+    if (finished || partialSent || !ENDPOINT || !Object.keys(answers).length) return;
+    var d = payload(); if (!d.phone) return;
+    partialSent = true; d.partial = true;
+    try { navigator.sendBeacon(STEP2, new Blob([JSON.stringify(d)], { type: 'application/json' })); } catch (e) {}
+  });
+
+  function finish() {
+    finished = true; drop('sshoQuiz'); drop('sshoLead'); drop('sshoLeadTracked');
+    location.href = 'thanks.html';
+  }
+  function submit(e) {
+    e.preventDefault();
+    var f = e.target, btn = f.querySelector('button[type=submit]'), err = document.getElementById('err'), fin = document.getElementById('finish');
+    if (btn.disabled) return;
+    ['first_name', 'phone', 'email'].forEach(function (n) { var el = f.elements[n]; if (el) answers[n] = el.value.trim(); });
+    if (needPhone) {
+      var dg = String(answers.phone || '').replace(/\D/g, ''); if (dg.length === 11 && dg.charAt(0) === '1') dg = dg.slice(1);
+      if (dg.length !== 10 || !/^[2-9]/.test(dg)) { err.hidden = false; err.textContent = 'Please write a 10-digit phone number.'; f.elements.phone.focus(); return; }
+      answers.phone = dg;
+    }
+    persist();
+    var d = payload();
+    if (!ENDPOINT) { finish(); return; }
+    btn.disabled = true; err.hidden = true;
+    fetch(STEP2, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) })
+      .then(function (r) { if (!r.ok) throw new Error('bad'); finish(); })
+      .catch(function () { btn.disabled = false; err.hidden = false; err.textContent = 'Sorry, that did not send. Please try again, or call (503) 444-8706.'; if (fin && lead.phone) fin.hidden = false; });
+  }
+
+  try { history.replaceState({ i: i }, ''); } catch (e) {}
+  render();
+})();
+</script>
+</body>
+</html>
